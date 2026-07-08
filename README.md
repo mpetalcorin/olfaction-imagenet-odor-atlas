@@ -3,7 +3,7 @@
 **A standardised multimodal odor atlas workflow for molecular smell representation learning.**
 
 This repository contains a Jupyter notebook that simulates a public, standardised odor-event atlas designed to illustrate how the field could create an **ImageNet moment for olfaction**. The workflow links molecular structure, mixture context, sensor-array responses, receptor-like biological signals, perceptual descriptors, real-world domains, and uncertainty-aware deployment metrics.
-
+<img width="1536" height="1024" alt="Olfaction" src="https://github.com/user-attachments/assets/9c333687-13c4-4081-992b-000ad8c37579" />
 ## Project goal
 
 The aim is to prototype the computational architecture for a global odor atlas that teaches AI how molecular structure becomes biological smell, sensor signal, and real-world meaning.
