@@ -39,7 +39,7 @@ imagenet_moment_for_olfaction_standardised_odor_atlas.ipynb
 
 ## Scientific basis
 
-The simulated data are not real patient, ARIA, commercial, or unpublished data. Values and biological assumptions are benchmarked from peer-reviewed olfaction, electronic-nose, VOC, and molecular-representation-learning literature indexed in PubMed, including work on olfactory receptor coding, the DREAM Olfaction Prediction Challenge, principal odor-map representation learning, electronic-nose machine learning, sensor drift, and volatile organic compound profiling.
+The simulated data are not real patient, commercial, or unpublished data. Values and biological assumptions are benchmarked from peer-reviewed olfaction, electronic-nose, VOC, and molecular-representation-learning literature indexed in journal references, including work on olfactory receptor coding, the DREAM Olfaction Prediction Challenge, principal odor-map representation learning, electronic-nose machine learning, sensor drift, and volatile organic compound profiling.
 
 ## Suggested environment
 
@@ -68,4 +68,4 @@ pip install rdkit-pypi xgboost shap umap-learn torch
 
 ## Citation note
 
-This repository is a research and portfolio demonstration. For manuscript use, cite the original PubMed-indexed literature and clearly state that the notebook uses simulated datasets benchmarked from published ranges.
+This repository is a research and demonstration. Cite the original scientific journal-indexed literature and clearly state that the notebook uses simulated datasets benchmarked from published ranges.
